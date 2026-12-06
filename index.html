@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Drawing App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎨 Creative Drawing Studio</h1>
+        <p>Bring your imagination to life!</p>
+
+        <div class="toolbar">
+            <label>Shape</label>
+            <select id="shape">
+                <option value="freehand">Freehand</option>
+                <option value="line">Line</option>
+                <option value="circle">Circle</option>
+                <option value="rectangle">Rectangle</option>
+            </select>
+
+            <label>Color</label>
+            <input type="color" id="color" value="#6c63ff">
+
+            <label>Brush Size</label>
+            <input type="range" id="size" min="1" max="30" value="5">
+            <span id="sizeValue">5</span>
+
+            <button id="eraser">Eraser</button>
+            <button id="clear">Clear Canvas</button>
+        </div>
+
+        <canvas id="canvas" width="900" height="450"></canvas>
+
+        <p class="footer">Create • Draw • Enjoy ✨</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
